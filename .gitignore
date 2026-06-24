@@ -1,0 +1,12 @@
+SAC/
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+.cache/
+huggingface/
+model/
+models/
+*.bin
+*.safetensors
+*.log
